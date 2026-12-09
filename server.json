@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.hoghogh/chistara",
   "title": "چیستارا — Iranian Legal Corpus",
-  "description": "Iranian statutes, rulings, opinions and legal calculators. Needs a paid Chistara connection link.",
-  "version": "1.1.1",
+  "description": "Iranian law: 70,000+ articles & notes, 50,000+ rulings, opinions, circulars, 14 calculators. Paid.",
+  "version": "1.3.1",
   "websiteUrl": "https://hoghogh.ai",
   "repository": {
     "url": "https://github.com/Chistara/chistara-mcp",
