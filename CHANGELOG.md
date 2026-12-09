@@ -2,6 +2,11 @@
 
 Versions follow the MCP Registry entry `ai.hoghogh/chistara` and the server's `serverInfo.version`.
 
+## 1.4.0 — 2026-12-09
+- The corpus figures follow the corpus: `search_law_articles` and the registry entry say 91,000+ articles and notes
+  (was 70,000+). The library also holds 17,000+ laws and regulations, 21,000+ advisory opinions and 20,000+ official
+  circulars and resolutions. Tools otherwise unchanged. The registry entry is published with the next release.
+
 ## 1.3.1 — 2026-12-09
 - Registry entry: the description names Iranian law and the corpus (70,000+ articles and notes, 50,000+ court rulings,
   advisory opinions, circulars, 14 calculators) and says that tool calls need a paid account. Tools unchanged.
